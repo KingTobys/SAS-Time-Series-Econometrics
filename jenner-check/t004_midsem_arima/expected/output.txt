@@ -1,0 +1,300 @@
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     1
+
+                                                  The ARIMA Procedure
+
+
+                                               Name of Variable = log_y              
+
+                                  Period(s) of Differencing                         1
+                                  Mean of Working Series                     0.010769
+                                  Standard Deviation                         0.022087
+                                  Number of Observations                           95
+                                  Observation(s) eliminated by differencing         1
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     11.47         6    0.0748     0.267    -0.016     0.088    -0.099    -0.162     0.007
+              12     15.77        12    0.2021     0.025     0.032     0.053    -0.098    -0.034    -0.155
+              18     34.62        18    0.0105    -0.279    -0.181     0.017     0.022     0.144     0.179
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     2
+
+                                                  The ARIMA Procedure
+
+
+                                                Name of Variable = log_y    
+
+                                            Mean of Working Series  5.097374
+                                            Standard Deviation      0.287656
+                                            Number of Observations        96
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6    457.09         6    <.0001     0.963     0.926     0.883     0.842     0.804     0.765
+              12    720.77        12    <.0001     0.729     0.692     0.653     0.614     0.577     0.536
+              18    841.52        18    <.0001     0.497     0.462     0.428     0.394     0.361     0.330
+              24    886.81        24    <.0001     0.303     0.277     0.252     0.230     0.206     0.184
+
+Augmented Dickey-Fuller Unit Root Tests
+
+Type         Lags         Rho  Pr < Rho     Tau  Pr < Tau       F    Pr > F
+Zero Mean       0      0.2008    0.7300    4.73    1.0000
+                1      0.2025    0.7304    3.25    0.9999
+                2      0.2133    0.7331    3.78    1.0000
+                3      0.2139    0.7332    3.01    0.9995
+                4      0.2085    0.7319    3.50    1.0000
+                5      0.2021    0.7303    3.34    0.9999
+                6      0.1984    0.7294    2.79    0.9987
+                7      0.1962    0.7289    2.67    0.9982
+                8      0.1946    0.7285    2.35    0.9954
+                9      0.1937    0.7283    2.29    0.9945
+               10      0.1852    0.7261    2.44    0.9964
+               11      0.1854    0.7262    2.23    0.9937
+               12      0.1794    0.7247    2.61    0.9978
+Single Mean     0      0.1605    0.9630    0.21    0.9716   11.08    0.0010
+                1     -0.1013    0.9499   -0.10    0.9453    5.28    0.0335
+                2     -0.4808    0.9257   -0.53    0.8783    7.43    0.0010
+                3     -0.6125    0.9160   -0.57    0.8708    4.80    0.0475
+                4     -0.5682    0.9194   -0.65    0.8521    6.50    0.0127
+                5     -0.4157    0.9303   -0.49    0.8862    5.83    0.0216
+                6     -0.3271    0.9362   -0.34    0.9125    4.01    0.0910
+                7     -0.3480    0.9348   -0.36    0.9094    3.70    0.1401
+                8     -0.4247    0.9295   -0.40    0.9034    2.90    0.3396
+                9     -0.5146    0.9231   -0.48    0.8892    2.81    0.3640
+               10     -0.2035    0.9438   -0.21    0.9314    3.02    0.3103
+               11     -0.3963    0.9314   -0.38    0.9061    2.62    0.4102
+               12     -0.0014    0.9551   -0.00    0.9549    3.39    0.2183
+Trend           0     -5.9612    0.7383   -1.64    0.7683    1.51    0.8745
+                1    -11.6295    0.3124   -2.27    0.4433    2.66    0.6495
+                2    -10.4984    0.3817   -2.20    0.4826    2.43    0.6948
+                3    -16.8800    0.1087   -2.61    0.2764    3.41    0.5024
+                4    -12.1286    0.2843   -2.27    0.4439    2.61    0.6599
+                5    -11.2367    0.3345   -2.08    0.5487    2.17    0.7455
+                6    -15.3522    0.1497   -2.19    0.4874    2.41    0.6991
+                7    -17.7923    0.0884   -2.23    0.4688    2.48    0.6846
+                8    -30.9035    0.0035   -2.49    0.3349    3.09    0.5653
+                9    -48.3968    <.0001   -2.62    0.2731    3.43    0.4986
+               10    -29.6491    0.0048   -2.19    0.4890    2.41    0.6980
+               11   -116.9424    <.0001   -2.53    0.3128    3.21    0.5427
+               12    -25.6888    0.0133   -1.86    0.6687    1.77    0.8237
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     3
+
+                                                  The ARIMA Procedure
+
+
+                                               Name of Variable = log_y              
+
+                                  Period(s) of Differencing                         1
+                                  Mean of Working Series                     0.010769
+                                  Standard Deviation                         0.022087
+                                  Number of Observations                           95
+                                  Observation(s) eliminated by differencing         1
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     11.47         6    0.0748     0.267    -0.016     0.088    -0.099    -0.162     0.007
+              12     15.77        12    0.2021     0.025     0.032     0.053    -0.098    -0.034    -0.155
+              18     34.62        18    0.0105    -0.279    -0.181     0.017     0.022     0.144     0.179
+
+Minimum Information Criterion
+
+Lags           MA 0       MA 1       MA 2       MA 3       MA 4       MA 5
+AR 0       -7.72928    -7.7901   -7.74693   -7.71851   -7.67093   -7.67534
+AR 1       -7.77084   -7.74373     -7.699   -7.67118    -7.6245   -7.62981
+AR 2       -7.73551   -7.69787   -7.65377   -7.63495   -7.59126   -7.58356
+AR 3       -7.71717   -7.67138   -7.62613   -7.58712   -7.54824   -7.54166
+AR 4       -7.69755   -7.65218   -7.61139   -7.56406   -7.52296   -7.49373
+AR 5       -7.66158   -7.61918   -7.57162   -7.53457   -7.48687   -7.46377
+
+Error series model: AR(5)
+Minimum Table Value: BIC(0,1) = -7.7901
+
+                                         Conditional Least Squares Estimation            
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MA1,1      -0.44353   0.10537     -4.21    <.0001         1
+                              MA1,2      -0.01216   0.10551     -0.12    0.9085         2
+
+                                             Variance Estimate    0.000516
+                                             Std Error Estimate   0.022717
+                                             AIC                  -447.504
+                                             SBC                  -442.396
+                                             Number of Residuals        95
+
+                                          Correlations of Parameter Estimates
+
+                                          Parameter     MA1,1     MA1,2
+                                          MA1,1         1.000     0.426
+                                          MA1,2         0.426     1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      9.05         4    0.0598     0.002     0.089     0.231     0.041    -0.023     0.162
+              12     17.81        10    0.0582     0.101     0.086     0.201    -0.031     0.149     0.020
+              18     31.07        16    0.0132    -0.053    -0.031     0.172     0.056     0.169     0.218
+              24     33.94        22    0.0498     0.057    -0.011     0.078     0.045     0.106     0.012
+
+                                               Model for variable log_y      
+
+                                          Period(s) of Differencing         1
+
+                                                 Moving Average Factors            
+
+                                     Factor 1:  1 + 0.44353 B**(1) + 0.01216 B**(2)
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     4
+
+                                                  The ARIMA Procedure
+
+
+                                         Conditional Least Squares Estimation            
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MA1,1      -0.44107   0.09462     -4.66    <.0001         1
+
+                                             Variance Estimate    0.000511
+                                             Std Error Estimate   0.022598
+                                             AIC                  -449.485
+                                             SBC                  -446.931
+                                             Number of Residuals        95
+
+                                          Correlations of Parameter Estimates
+
+                                          Parameter     MA1,1
+                                          MA1,1         1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      9.09         5    0.1054     0.007     0.101     0.226     0.046    -0.021     0.162
+              12     18.05        11    0.0804     0.104     0.088     0.203    -0.029     0.151     0.018
+              18     31.47        17    0.0175    -0.049    -0.032     0.173     0.059     0.172     0.218
+              24     34.45        23    0.0589     0.060    -0.009     0.079     0.045     0.107     0.014
+
+                                               Model for variable log_y      
+
+                                          Period(s) of Differencing         1
+
+                                                Moving Average Factors    
+
+                                             Factor 1:  1 + 0.44107 B**(1)
+
+                                           Forecasts for variable log_y            
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                     97    5.6609     0.0226      5.6166     5.7052
+                                     98    5.6609     0.0396      5.5832     5.7386
+                                     99    5.6609     0.0513      5.5604     5.7614
+                                    100    5.6609     0.0608      5.5418     5.7800
+                                    101    5.6609     0.0689      5.5258     5.7960
+                                    102    5.6609     0.0762      5.5115     5.8103
+                                    103    5.6609     0.0829      5.4984     5.8234
+                                    104    5.6609     0.0891      5.4863     5.8355
+                                    105    5.6609     0.0948      5.4750     5.8468
+                                    106    5.6609     0.1003      5.4644     5.8574
+                                    107    5.6609     0.1054      5.4543     5.8675
+                                    108    5.6609     0.1103      5.4446     5.8772
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     5
+
+                                                  The ARIMA Procedure
+
+
+                                         Conditional Least Squares Estimation            
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MA1,1      -0.44107   0.09462     -4.66    <.0001         1
+
+                                             Variance Estimate    0.000511
+                                             Std Error Estimate   0.022598
+                                             AIC                  -449.485
+                                             SBC                  -446.931
+                                             Number of Residuals        95
+
+                                          Correlations of Parameter Estimates
+
+                                          Parameter     MA1,1
+                                          MA1,1         1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      9.09         5    0.1054     0.007     0.101     0.226     0.046    -0.021     0.162
+              12     18.05        11    0.0804     0.104     0.088     0.203    -0.029     0.151     0.018
+              18     31.47        17    0.0175    -0.049    -0.032     0.173     0.059     0.172     0.218
+              24     34.45        23    0.0589     0.060    -0.009     0.079     0.045     0.107     0.014
+
+                                               Model for variable log_y      
+
+                                          Period(s) of Differencing         1
+
+                                                Moving Average Factors    
+
+                                             Factor 1:  1 + 0.44107 B**(1)
+
+                                           Forecasts for variable log_y            
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                     85    5.5335     0.0226      5.4892     5.5778
+                                     86    5.5335     0.0396      5.4558     5.6112
+                                     87    5.5335     0.0513      5.4329     5.6340
+                                     88    5.5335     0.0608      5.4144     5.6526
+                                     89    5.5335     0.0689      5.3984     5.6686
+                                     90    5.5335     0.0762      5.3840     5.6829
+                                     91    5.5335     0.0829      5.3710     5.6960
+                                     92    5.5335     0.0891      5.3589     5.7081
+                                     93    5.5335     0.0948      5.3476     5.7194
+                                     94    5.5335     0.1003      5.3369     5.7300
+                                     95    5.5335     0.1054      5.3268     5.7401
+                                     96    5.5335     0.1103      5.3172     5.7498
+                                     97    5.5335     0.1151      5.3080     5.7590
+                                     98    5.5335     0.1196      5.2991     5.7678
+                                     99    5.5335     0.1239      5.2906     5.7764
+                                    100    5.5335     0.1281      5.2823     5.7846
+                                    101    5.5335     0.1322      5.2744     5.7926
+                                    102    5.5335     0.1362      5.2666     5.8003
+                                    103    5.5335     0.1400      5.2591     5.8079
+                                    104    5.5335     0.1437      5.2518     5.8152
+                                    105    5.5335     0.1474      5.2446     5.8223
+                                    106    5.5335     0.1509      5.2376     5.8293
+                                    107    5.5335     0.1544      5.2308     5.8361
+                                    108    5.5335     0.1578      5.2242     5.8428
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     6
+
+                                                  The MEANS Procedure
+
+                                             Analysis Variable : squaredEr
+
+                                                              Mean
+                                                      ------------
+                                                         0.0024229
+                                                      ------------
+

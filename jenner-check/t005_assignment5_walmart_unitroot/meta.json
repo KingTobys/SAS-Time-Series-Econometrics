@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_assignment5_walmart_unitroot",
+  "source_file": "Assignment 5.sas",
+  "source_blob_sha": "10049e7c8196989da711601bd3c57748a31c41e9",
+  "source_commit": "9acd8c6f333fbf5855e9e450b12ee45decbf44be",
+  "notes": "Assignment 5 unmodified; MYCON.WALMART is a simulated 100-day adjusted-close series created in autoexec.sas."
+}

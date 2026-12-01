@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_assignment1_cars",
+  "source_file": "Assignment1 -Harold Tobias Adu-Twum.sas",
+  "source_blob_sha": "55e440a7938bd9b01ee1717e9bcdb387d02fba7f",
+  "source_commit": "9acd8c6f333fbf5855e9e450b12ee45decbf44be",
+  "notes": "Questions 1-4 of the sashelp.cars exercises, unmodified; question 5 (reads an external class_col.txt) is not included."
+}

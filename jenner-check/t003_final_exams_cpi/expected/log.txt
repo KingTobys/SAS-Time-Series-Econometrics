@@ -1,0 +1,107 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* stand-in for the course library: MYCON.FE with a monthly CPI series (96 rows) */
+5          libname mycon '.';
+NOTE: Library MYCON assigned path=..
+6          data mycon.fe;
+7            retain seed 4711 g 0.002 lcpi 5.4 e1 0;
+8            do i = 1 to 96;
+9              e = 0.0008*rannor(seed);
+10             g = g + e;                     /* drifting growth rate */
+11             lcpi = lcpi + g + 0.002*rannor(seed);
+12             CPIAUCSL = exp(lcpi);
+13             date = intnx('month', '01jan2015'd, i-1);
+14             format date date9.;
+15             output;
+16           end;
+17           drop i seed g lcpi e e1;
+18         run;
+NOTE: DATA MYCON.FE
+
+
+NOTE: The data set MYCON.FE has 96 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+19
+20
+21         data MYCON.INF_CPI;
+22         	set MYCON.FE;
+23         	tr1_CPIAUCSL=lag1(CPIAUCSL);
+24         	tr2_CPIAUCSL=(log(CPIAUCSL)-log(lag1(CPIAUCSL)))*100;
+25         run;
+NOTE: DATA MYCON.INF_CPI
+
+NOTE: Missing values were generated as a result of performing an operation on missing values.
+      Each place is given by: (Number of times) at (Line):(Column).
+      1 at 24:29   1 at 24:50
+
+NOTE: There were 96 observations read from the data set MYCON.FE.
+NOTE: The data set MYCON.INF_CPI has 96 observations and 4 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+26
+27
+28
+29         proc univariate data=mycon.inf_cpi;
+30         run;
+NOTE: PROC UNIVARIATE
+31
+32
+33
+34
+35         proc arima data=MYCON.INF_CPI;
+36         	identify var=tr2_CPIAUCSL;
+37         	estimate  method =ML;
+38         	forecast lead=5 back=5 alpha=0.05;
+39         	run;
+40
+41
+42         proc arima data=MYCON.INF_CPI;
+NOTE: PROC ARIMA data=MYCON.INF_CPI
+
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+43         	identify var=tr2_CPIAUCSL(1) minic stationarity=(adf=12);
+44         	estimate  method =ML;
+45         	forecast lead=5 back=5 alpha=0.05;
+46         	run;
+47
+48         proc arima data=MYCON.INF_CPI;
+NOTE: PROC ARIMA data=MYCON.INF_CPI
+
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+49         	identify var=tr2_CPIAUCSL (1) minic stationarity=(adf=3);
+50         	estimate q=(1 2 3) noint method =ML;
+51         	forecast lead=5 back=5 alpha=0.05;
+52         	run;
+53
+54
+55         proc arima data=MYCON.INF_CPI;
+NOTE: PROC ARIMA data=MYCON.INF_CPI
+
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+56         	identify var=tr2_CPIAUCSL (1) minic stationarity=(adf=3);
+57         	estimate q=(1 2 3 4) noint method =ML;
+58         	forecast lead=12 back=0 alpha=0.05;
+59         	run;
+60
+61         proc arima data=MYCON.INF_CPI;
+NOTE: PROC ARIMA data=MYCON.INF_CPI
+
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+62         	identify var=tr2_CPIAUCSL (1) minic stationarity=(adf=3);
+63         	estimate p=(1 2) q=(1 2 3 4) noint method =ML;
+64         	forecast lead=5 back=5 alpha=0.05;
+65         	run;
+66
+67
+NOTE: PROC ARIMA data=MYCON.INF_CPI
+
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+NOTE: ODS plot written: ./ods_output/arima_seriescorrpanel.svg
+NOTE: ODS plot written: ./ods_output/arima_residualcorrpanel.svg
+NOTE: ODS plot written: ./ods_output/arima_residualnormalitypanel.svg
+NOTE: ODS plot written: ./ods_output/arima_forecastsonlyplot.svg

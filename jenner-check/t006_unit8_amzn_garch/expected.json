@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-01T17:53:51.970450Z",
+  "_captured_run_id": "r_70e994c00f784f7c90676ba68e222df3",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set MYCON.AMZNGARCH has 100 observations and 2 variables.",
+    "NOTE: PROC SGPLOT data=MYCON.AMZNGARCH",
+    "NOTE: There were 100 observations read from the data set MYCON.AMZNGARCH.",
+    "NOTE: The data set WORK.RETURNS has 100 observations and 3 variables."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

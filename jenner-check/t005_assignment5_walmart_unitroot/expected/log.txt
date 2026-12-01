@@ -1,0 +1,79 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3          options validvarname=any; /* the course data uses names with blanks, e.g. 'Adj Close'n */
+NOTE: Option VALIDVARNAME changed to ANY.
+4
+5          /* stand-in for the course library: MYCON.WALMART with a daily adjusted-close series (100 rows) */
+6          libname mycon '.';
+NOTE: Library MYCON assigned path=..
+7          data mycon.walmart(rename=(p='Adj Close'n));
+8            retain seed 77 p 60;
+9            do i = 1 to 100;
+10             p = p + 0.05 + 0.6*rannor(seed);
+11             Date = '02jan2020'd + i - 1;
+12             format Date date9.;
+13             output;
+14           end;
+15           drop i seed;
+16         run;
+NOTE: DATA MYCON.WALMART
+
+
+NOTE: The data set MYCON.WALMART has 100 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+17
+18         * Checking trends of graphs and initial stationarity and indication of which case to use;
+19         ods noproctitle;
+20         ods graphics / imagemap=on;
+NOTE: ODS Graphics is ON (format=SVG).
+21
+22         proc timeseries data=MYCON.WALMART plots=(series corr);
+23         	var 'Adj Close'n / transform=none dif=0;
+24         run;
+NOTE: PROC TIMESERIES data=MYCON.WALMART
+
+NOTE: Variable: Adj Close
+NOTE: Number of Observations: 100
+NOTE: Seasonality: 1
+NOTE: Decomposition Mode: multoradd
+NOTE: ODS plot written: ./ods_output/timeseries_series.svg
+NOTE: ODS plot written: ./ods_output/timeseries_corr.svg
+25
+26         /* Unit root test analysis */
+27         proc arima data=MYCON.WALMART plots=none;
+28         	ods select StationarityTests;
+29         	identify var='Adj Close'n stationarity=(adf=12);
+30         	run;
+31         quit;
+NOTE: PROC ARIMA data=MYCON.WALMART
+
+NOTE: PROC ARIMA completed. 0 model(s) estimated.
+32
+33
+34
+35
+36
+37
+38
+39         * Adding minic and checking stationarity with adf and pp;
+40         ods noproctitle;
+41         ods graphics / imagemap=on;
+NOTE: ODS Graphics is ON (format=SVG).
+42
+43         proc arima data=MYCON.WALMART plots
+44             (only)=(series(corr crosscorr) residual(corr normal)
+45         		forecast(forecastonly));
+46         	*identify var='Adj Close'n(1) minic stationarity=(adf=12);
+47         	identify var='Adj Close'n(1) minic stationarity=(pp);
+48         	estimate method=ML;
+49         	run;
+50         quit;
+NOTE: PROC ARIMA data=MYCON.WALMART
+
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+NOTE: ODS plot written: ./ods_output/arima_seriescorrpanel.svg
+NOTE: ODS plot written: ./ods_output/arima_residualcorrpanel.svg
+NOTE: ODS plot written: ./ods_output/arima_residualnormalitypanel.svg

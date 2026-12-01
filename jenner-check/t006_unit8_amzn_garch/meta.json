@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_unit8_amzn_garch",
+  "source_file": "ASSIGNMENT UNIT 8.sas",
+  "source_blob_sha": "553ddddde9a6732a61c0be4eb237458dfcc13603",
+  "source_commit": "9acd8c6f333fbf5855e9e450b12ee45decbf44be",
+  "notes": "Unit 8 ARCH/GARCH assignment unmodified; MYCON.AMZNGARCH is a simulated 100-day price series created in autoexec.sas."
+}

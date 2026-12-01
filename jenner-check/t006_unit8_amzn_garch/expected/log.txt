@@ -1,0 +1,149 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* stand-in for the course library: MYCON.AMZNGARCH with daily closing prices (100 rows) */
+5          libname mycon '.';
+NOTE: Library MYCON assigned path=..
+6          data mycon.amzngarch;
+7            retain seed 91 lp 4.6;
+8            do i = 1 to 100;
+9              lp = lp + 0.0005 + 0.02*rannor(seed);
+10             Close = exp(lp);
+11             date = '04jan2021'd + i - 1;
+12             format date date9.;
+13             output;
+14           end;
+15           drop i seed lp;
+16         run;
+NOTE: DATA MYCON.AMZNGARCH
+
+
+NOTE: The data set MYCON.AMZNGARCH has 100 observations and 2 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+17
+18
+19         proc sgplot data=MYCON.AMZNGARCH;
+20         	series x=date y=Close/;
+21         	xaxis grid;
+22         	yaxis grid;
+23         run;
+NOTE: PROC SGPLOT data=MYCON.AMZNGARCH
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot.svg
+24
+25         data returns;
+26              set mycon.AMZNGARCH;
+27              ret = log(Close) - lag1(log(Close));
+28         run;
+NOTE: DATA WORK.RETURNS
+
+NOTE: Missing values were generated as a result of performing an operation on missing values.
+      Each place is given by: (Number of times) at (Line):(Column).
+      1 at 27:23
+
+NOTE: There were 100 observations read from the data set MYCON.AMZNGARCH.
+NOTE: The data set WORK.RETURNS has 100 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+29
+30         proc sgplot data=Work.returns;
+31         	series x=date y=ret/;
+32         	xaxis grid;
+33         	yaxis grid;
+34         run;
+NOTE: PROC SGPLOT data=WORK.RETURNS
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot1.svg
+35
+36         proc arima data=Work.returns;
+37            identify var=ret;
+38         run;
+39
+40         proc arima data=Work.returns out= work.resids;
+NOTE: PROC ARIMA data=WORK.RETURNS
+
+NOTE: PROC ARIMA completed. 0 model(s) estimated.
+41            identify var=ret;
+42            estimate P=(1) method= ml;
+43            forecast;
+44         run;
+45
+46         data work.resids;
+NOTE: PROC ARIMA data=WORK.RETURNS
+
+NOTE: Output dataset WORK.RESIDS created with 124 observations.
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+47           set work.resids;
+48           sq_resids = RESIDUAL**2;
+49         run;
+NOTE: DATA WORK.RESIDS
+
+NOTE: Missing values were generated as a result of performing an operation on missing values.
+      Each place is given by: (Number of times) at (Line):(Column).
+      1 at 48:23
+
+NOTE: There were 100 observations read from the data set WORK.RESIDS.
+NOTE: The data set WORK.RESIDS has 100 observations and 7 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+50
+51         proc arima data=Work.resids;
+52            identify var=sq_resids minic;
+53            estimate method= ml;
+54         run;
+55
+56         proc autoreg data = work.returns outest = work.arch_est;
+NOTE: PROC ARIMA data=WORK.RESIDS
+
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+57           model ret = / nlag = 1 garch = (p=1, q=1);
+58           output out = work.arch_res CPEV = htpred HT = ht p = yhat pm=ytrend residual= RESIDUAL;
+59         run;
+NOTE: PROC AUTOREG data=WORK.RETURNS
+
+NOTE: The data set WORK.ARCH_EST has 1 observations and 15 variables.
+NOTE: The data set WORK.ARCH_RES has 100 observations and 8 variables.
+60
+61         proc sgplot data=work.arch_res;
+62         	series x=date y=ht/;
+63         	xaxis grid;
+64         	yaxis grid;
+65         run;
+NOTE: PROC SGPLOT data=WORK.ARCH_RES
+
+NOTE: PROC SGPLOT output written to: ./ods_output/sgplot2.svg
+66
+67         data work.resids;
+68           set work.arch_res;
+69           sq_resids = RESIDUAL**2/ht;
+70         run;
+NOTE: DATA WORK.RESIDS
+
+NOTE: Missing values were generated as a result of performing an operation on missing values.
+      Each place is given by: (Number of times) at (Line):(Column).
+      1 at 69:23   1 at 69:26
+
+NOTE: There were 100 observations read from the data set WORK.ARCH_RES.
+NOTE: The data set WORK.RESIDS has 100 observations and 9 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+71
+72         proc arima data=Work.resids;
+73            identify var=sq_resids minic;
+74            estimate method= ml;
+75         run;
+76
+77
+NOTE: PROC ARIMA data=WORK.RESIDS
+
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+NOTE: ODS plot written: ./ods_output/arima_forecastsonlyplot.svg
+NOTE: ODS plot written: ./ods_output/arima_seriescorrpanel.svg
+NOTE: ODS plot written: ./ods_output/arima_residualcorrpanel.svg
+NOTE: ODS plot written: ./ods_output/arima_residualnormalitypanel.svg

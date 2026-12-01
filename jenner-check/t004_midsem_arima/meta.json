@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_midsem_arima",
+  "source_file": "MIDSEM.sas",
+  "source_blob_sha": "a174821d125bd71fa89be8f05255050b4fb85ab8",
+  "source_commit": "9acd8c6f333fbf5855e9e450b12ee45decbf44be",
+  "notes": "Midterm ARIMA script: identification, ADF test, the log_y MA(1,2) fit, forecast, hold-back MSE and level forecast; the y-candidate model fits are not included. MYCON.MIDS is simulated in autoexec.sas."
+}

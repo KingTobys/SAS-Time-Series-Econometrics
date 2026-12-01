@@ -1,0 +1,782 @@
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     1
+
+                                                The UNIVARIATE Procedure
+                                                  Variable:  CPIAUCSL
+
+                                                        Moments
+
+                            N                          96    Sum Weights                 96
+                            Mean               214.233821    Sum Observations    20566.4468
+                            Std Deviation      12.2242605    Variance            149.432546
+                            Skewness           -0.3989903    Kurtosis            -1.6571448
+                            Uncorrected SS     4420224.59    Corrected SS        14196.0918
+                            Coeff Variation    5.70603673    Std Error Mean      1.24763337
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     214.2338     Std Deviation           12.22426
+                                 Median   221.6614     Variance               149.43255
+                                 Mode           .      Range                   30.57712
+                                                       Interquartile Range     25.63454
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  171.7122    Pr > |t|    <.0001
+                                    Sign           M        48    Pr >= |M|   <.0001
+                                    Signed Rank    S      2328    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max     226.900
+                                                99%          226.900
+                                                95%          226.150
+                                                90%          225.839
+                                                75% Q3       225.381
+                                                50% Median   221.661
+                                                25% Q1       199.747
+                                                10%          197.057
+                                                5%           196.607
+                                                1%           196.322
+                                                0% Min       196.322
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          196.322        88   226.150        35
+                                          196.556        89   226.195        11
+                                          196.576        84   226.273        33
+                                          196.585        85   226.834        32
+                                          196.607        81   226.900        34
+
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  date
+
+                                                        Moments
+
+                            N                          96    Sum Weights                 96
+                            Mean               21534.2083    Sum Observations       2067284
+                            Std Deviation      847.927007    Variance            718980.209
+                            Skewness           -0.0001337    Kurtosis            -1.1998459
+                            Uncorrected SS     4.45856E10    Corrected SS        68303119.8
+                            Coeff Variation    3.93758152    Std Error Mean      86.5411877
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     21534.21     Std Deviation          847.92701
+                                 Median   21534.50     Variance                  718980
+                                 Mode           .      Range                       2891
+                                                       Interquartile Range         1461
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  248.8319    Pr > |t|    <.0001
+                                    Sign           M        48    Pr >= |M|   <.0001
+                                    Signed Rank    S      2328    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level        Quantile
+                                                ----------  ---------
+                                                100% Max    01DEC2022
+                                                99%         01DEC2022
+                                                95%         01AUG2022
+                                                90%         01MAR2022
+                                                75% Q3      16DEC2020
+                                                50% Median  16DEC2018
+                                                25% Q1      16DEC2016
+                                                10%         01OCT2015
+                                                5%          01MAY2015
+                                                1%          01JAN2015
+                                                0% Min      01JAN2015
+
+                                                  Extreme Observations          
+
+                                              Lowest               Highest
+                                            Value       Obs      Value       Obs
+                                        ---------  --------  ---------  --------
+                                        01JAN2015         1  01AUG2022        92
+                                        01FEB2015         2  01SEP2022        93
+                                        01MAR2015         3  01OCT2022        94
+                                        01APR2015         4  01NOV2022        95
+                                        01MAY2015         5  01DEC2022        96
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  tr1_CPIAUCSL
+
+                                                        Moments
+
+                            N                          95    Sum Weights                 95
+                            Mean               214.415646    Sum Observations    20369.4863
+                            Std Deviation      12.1579076    Variance            147.814718
+                            Skewness           -0.4246341    Kurtosis            -1.6309811
+                            Uncorrected SS     4381431.15    Corrected SS        13894.5835
+                            Coeff Variation    5.67025209    Std Error Mean        1.247375
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     214.4156     Std Deviation           12.15791
+                                 Median   222.3672     Variance               147.81472
+                                 Mode           .      Range                   30.57712
+                                                       Interquartile Range     25.58366
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  171.8935    Pr > |t|    <.0001
+                                    Sign           M      47.5    Pr >= |M|   <.0001
+                                    Signed Rank    S      2280    Pr >= |S|   <.0001
+
+                                                Quantiles (Definition 5)
+
+                                                Level       Quantile
+                                                ----------  --------
+                                                100% Max     226.900
+                                                99%          226.900
+                                                95%          226.150
+                                                90%          225.839
+                                                75% Q3       225.389
+                                                50% Median   222.367
+                                                25% Q1       199.805
+                                                10%          197.113
+                                                5%           196.607
+                                                1%           196.322
+                                                0% Min       196.322
+
+                                                  Extreme Observations         
+
+                                               Lowest             Highest
+                                            Value       Obs     Value       Obs
+                                         --------  --------  --------  --------
+                                          196.322        89   226.150        36
+                                          196.556        90   226.195        12
+                                          196.576        85   226.273        34
+                                          196.585        86   226.834        33
+                                          196.607        82   226.900        35
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1     1.04    100.00
+
+
+                                                The UNIVARIATE Procedure
+                                                Variable:  tr2_CPIAUCSL
+
+                                                        Moments
+
+                            N                          95    Sum Weights                 95
+                            Mean               -0.1284785    Sum Observations    -12.205455
+                            Std Deviation      0.29512896    Variance             0.0871011
+                            Skewness           -0.4545906    Kurtosis             -0.253593
+                            Uncorrected SS     9.75564173    Corrected SS        8.18750349
+                            Coeff Variation    -229.71082    Std Error Mean      0.03027959
+
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     -0.12848     Std Deviation            0.29513
+                                 Median   -0.08551     Variance                 0.08710
+                                 Mode           .      Range                    1.32093
+                                                       Interquartile Range      0.41810
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  -4.24307    Pr > |t|    <.0001
+                                    Sign           M     -12.5    Pr >= |M|   0.0134
+                                    Signed Rank    S      -969    Pr >= |S|   0.0002
+
+                                                Quantiles (Definition 5)
+
+                                                Level         Quantile
+                                                ----------  ----------
+                                                100% Max     0.3698050
+                                                99%          0.3698050
+                                                95%          0.3043682
+                                                90%          0.2681586
+                                                75% Q3       0.0808472
+                                                50% Median  -0.0855089
+                                                25% Q1      -0.3372494
+                                                10%         -0.4969315
+                                                5%          -0.6822270
+                                                1%          -0.9511291
+                                                0% Min      -0.9511291
+
+                                                 Extreme Observations          
+
+                                              Lowest              Highest
+                                            Value       Obs     Value       Obs
+                                        ---------  --------  --------  --------
+                                        -0.951129        66  0.304368         2
+                                        -0.851561        53  0.343592        26
+                                        -0.719166        56  0.345951         3
+                                        -0.704205        59  0.353991        32
+                                        -0.682227        71  0.369805        90
+
+
+                                                     Missing Values
+ 
+                                                         -----Percent Of-----
+                                          Missing                    Missing
+                                            Value   Count  All Obs       Obs
+
+                                                .       1     1.04    100.00
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     2
+
+                                                  The ARIMA Procedure
+
+
+                                            Name of Variable = tr2_CPIAUCSL 
+
+                                            Mean of Working Series  -0.12848
+                                            Standard Deviation      0.293572
+                                            Number of Observations        95
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6    107.08         6    <.0001     0.496     0.378     0.371     0.430     0.485     0.345
+              12    151.55        12    <.0001     0.343     0.288     0.271     0.255     0.193     0.198
+              18    161.87        18    <.0001     0.174     0.166     0.084     0.118     0.062     0.085
+
+                                             Maximum Likelihood Estimation               
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MU         -0.12848   0.03028     -4.24    <.0001         0
+
+                                             Constant Estimate    -0.12848
+                                             Variance Estimate    0.087101
+                                             Std Error Estimate   0.295129
+                                             AIC                  38.72787
+                                             SBC                  41.28175
+                                             Number of Residuals        95
+
+                                          Correlations of Parameter Estimates
+
+                                          Parameter        MU
+                                          MU            1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6    107.08         6    <.0001     0.496     0.378     0.371     0.430     0.485     0.345
+              12    151.55        12    <.0001     0.343     0.288     0.271     0.255     0.193     0.198
+              18    161.87        18    <.0001     0.174     0.166     0.084     0.118     0.062     0.085
+              24    165.38        24    <.0001    -0.013     0.006    -0.008    -0.060    -0.040    -0.147
+
+                                            Model for variable tr2_CPIAUCSL
+
+                                            Estimated Mean  -0.12848
+
+                                       Forecasts for variable tr2_CPIAUCSL         
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                     92   -0.1285     0.2951     -0.7069     0.4500
+                                     93   -0.1285     0.2951     -0.7069     0.4500
+                                     94   -0.1285     0.2951     -0.7069     0.4500
+                                     95   -0.1285     0.2951     -0.7069     0.4500
+                                     96   -0.1285     0.2951     -0.7069     0.4500
+                                     97   -0.1285     0.2951     -0.7069     0.4500
+                                     98   -0.1285     0.2951     -0.7069     0.4500
+                                     99   -0.1285     0.2951     -0.7069     0.4500
+                                    100   -0.1285     0.2951     -0.7069     0.4500
+                                    101   -0.1285     0.2951     -0.7069     0.4500
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     3
+
+                                                  The ARIMA Procedure
+
+
+                                            Name of Variable = tr2_CPIAUCSL          
+
+                                  Period(s) of Differencing                         1
+                                  Mean of Working Series                     -0.00415
+                                  Standard Deviation                          0.29296
+                                  Number of Observations                           94
+                                  Observation(s) eliminated by differencing         1
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     22.67         6    0.0009    -0.395    -0.109    -0.068     0.010     0.204    -0.127
+              12     24.15        12    0.0194     0.040    -0.042     0.000     0.062    -0.077     0.027
+              18     28.78        18    0.0511    -0.010     0.073    -0.093     0.070    -0.083     0.118
+
+Minimum Information Criterion
+
+Lags           MA 0       MA 1       MA 2       MA 3       MA 4       MA 5
+AR 0       -2.46735   -2.84489    -2.8178   -2.77003   -2.75542   -2.75582
+AR 1       -2.60186   -2.80918   -2.77191   -2.72372   -2.71098   -2.73525
+AR 2       -2.66821   -2.77011    -2.7249   -2.68257    -2.6633    -2.6906
+AR 3       -2.74114   -2.75465   -2.70869   -2.66201   -2.62864   -2.64299
+AR 4       -2.81824   -2.77118   -2.73147   -2.68325   -2.64193   -2.59776
+AR 5       -2.77305   -2.72472   -2.68473   -2.63653    -2.5993   -2.55178
+
+Error series model: AR(6)
+Minimum Table Value: BIC(0,1) = -2.84489
+
+Augmented Dickey-Fuller Unit Root Tests
+
+Type         Lags         Rho  Pr < Rho     Tau  Pr < Tau       F    Pr > F
+Zero Mean       0   -129.6981    <.0001  -14.56    <.0001
+                1   -245.6017    <.0001  -10.96    <.0001
+                2   1538.4522    1.0000   -9.96    <.0001
+                3    175.6975    1.0000   -9.37    <.0001
+                4    159.8845    1.0000   -6.72    <.0001
+                5    104.8285    1.0000   -6.14    <.0001
+                6    113.9602    1.0000   -4.91    <.0001
+                7    166.5092    1.0000   -4.04    <.0001
+                8    337.8821    1.0000   -3.47    0.0007
+                9  -1452.0451    <.0001   -3.13    0.0021
+               10   -444.8330    <.0001   -2.83    0.0052
+               11  -3074.6554    <.0001   -2.68    0.0079
+               12    162.6567    1.0000   -2.65    0.0085
+Single Mean     0   -129.7255    <.0001  -14.49    <.0001  104.92    0.0010
+                1   -246.0517    <.0001  -10.91    <.0001   59.49    0.0010
+                2   1508.9282    1.0000   -9.92    <.0001   49.17    0.0010
+                3    174.9587    1.0000   -9.34    <.0001   43.58    0.0010
+                4    158.4750    1.0000   -6.69    <.0001   22.38    0.0010
+                5    104.4320    1.0000   -6.10    <.0001   18.63    0.0010
+                6    113.4014    1.0000   -4.88    <.0001   11.90    0.0010
+                7    164.7511    1.0000   -4.01    0.0022    8.05    0.0010
+                8    327.6271    1.0000   -3.45    0.0119    5.96    0.0199
+                9  -1453.5392    <.0001   -3.10    0.0303    4.82    0.0468
+               10   -455.7113    <.0001   -2.81    0.0613    3.95    0.0947
+               11  -4608.5183    <.0001   -2.66    0.0853    3.54    0.1798
+               12    159.8728    1.0000   -2.63    0.0905    3.47    0.1980
+Trend           0   -129.8587    <.0001  -14.43    <.0001  104.14    0.0010
+                1   -247.8708    <.0001  -10.89    <.0001   59.28    0.0010
+                2   1305.6558    1.0000   -9.95    <.0001   49.54    0.0010
+                3    168.0691    1.0000   -9.46    <.0001   44.72    0.0010
+                4    144.5211    1.0000   -6.80    <.0001   23.16    0.0010
+                5     94.4334    1.0000   -6.17    <.0001   19.25    0.0010
+                6     93.1571    1.0000   -4.94    0.0006   12.42    0.0010
+                7    109.8136    1.0000   -4.08    0.0097    8.47    0.0130
+                8    134.0342    1.0000   -3.53    0.0427    6.33    0.0577
+                9    234.2492    1.0000   -3.10    0.1135    4.99    0.1930
+               10    209.1144    1.0000   -2.85    0.1846    4.18    0.3521
+               11    119.3920    1.0000   -2.73    0.2268    3.82    0.4224
+               12     64.4197    1.0000   -2.72    0.2339    3.77    0.4320
+
+                                             Maximum Likelihood Estimation               
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MU         -0.00415   0.03038     -0.14    0.8917         0
+
+                                             Constant Estimate    -0.00415
+                                             Variance Estimate    0.086748
+                                             Std Error Estimate   0.294531
+                                             AIC                  37.94906
+                                             SBC                  40.49236
+                                             Number of Residuals        94
+
+                                          Correlations of Parameter Estimates
+
+                                          Parameter        MU
+                                          MU            1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     22.67         6    0.0009    -0.395    -0.109    -0.068     0.010     0.204    -0.127
+              12     24.15        12    0.0194     0.040    -0.042     0.000     0.062    -0.077     0.027
+              18     28.78        18    0.0511    -0.010     0.073    -0.093     0.070    -0.083     0.118
+              24     35.00        24    0.0684    -0.123     0.053     0.034    -0.080     0.112    -0.108
+
+                                            Model for variable tr2_CPIAUCSL  
+
+                                          Estimated Mean             -0.00415
+                                          Period(s) of Differencing         1
+
+                                       Forecasts for variable tr2_CPIAUCSL         
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                     92   -0.0325     0.2945     -0.6098     0.5448
+                                     93   -0.0366     0.4165     -0.8530     0.7797
+                                     94   -0.0408     0.5101     -1.0407     0.9591
+                                     95   -0.0449     0.5891     -1.1995     1.1096
+                                     96   -0.0491     0.6586     -1.3399     1.2417
+                                     97   -0.0532     0.7214     -1.4673     1.3608
+                                     98   -0.0574     0.7793     -1.5847     1.4699
+                                     99   -0.0615     0.8331     -1.6943     1.5712
+                                    100   -0.0657     0.8836     -1.7975     1.6661
+                                    101   -0.0698     0.9314     -1.8953     1.7557
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     4
+
+                                                  The ARIMA Procedure
+
+
+                                            Name of Variable = tr2_CPIAUCSL          
+
+                                  Period(s) of Differencing                         1
+                                  Mean of Working Series                     -0.00415
+                                  Standard Deviation                          0.29296
+                                  Number of Observations                           94
+                                  Observation(s) eliminated by differencing         1
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     22.67         6    0.0009    -0.395    -0.109    -0.068     0.010     0.204    -0.127
+              12     24.15        12    0.0194     0.040    -0.042     0.000     0.062    -0.077     0.027
+              18     28.78        18    0.0511    -0.010     0.073    -0.093     0.070    -0.083     0.118
+
+Minimum Information Criterion
+
+Lags           MA 0       MA 1       MA 2       MA 3       MA 4       MA 5
+AR 0       -2.46735   -2.84489    -2.8178   -2.77003   -2.75542   -2.75582
+AR 1       -2.60186   -2.80918   -2.77191   -2.72372   -2.71098   -2.73525
+AR 2       -2.66821   -2.77011    -2.7249   -2.68257    -2.6633    -2.6906
+AR 3       -2.74114   -2.75465   -2.70869   -2.66201   -2.62864   -2.64299
+AR 4       -2.81824   -2.77118   -2.73147   -2.68325   -2.64193   -2.59776
+AR 5       -2.77305   -2.72472   -2.68473   -2.63653    -2.5993   -2.55178
+
+Error series model: AR(6)
+Minimum Table Value: BIC(0,1) = -2.84489
+
+Augmented Dickey-Fuller Unit Root Tests
+
+Type         Lags         Rho  Pr < Rho     Tau  Pr < Tau       F    Pr > F
+Zero Mean       0   -129.6981    <.0001  -14.56    <.0001
+                1   -245.6017    <.0001  -10.96    <.0001
+                2   1538.4522    1.0000   -9.96    <.0001
+                3    175.6975    1.0000   -9.37    <.0001
+Single Mean     0   -129.7255    <.0001  -14.49    <.0001  104.92    0.0010
+                1   -246.0517    <.0001  -10.91    <.0001   59.49    0.0010
+                2   1508.9282    1.0000   -9.92    <.0001   49.17    0.0010
+                3    174.9587    1.0000   -9.34    <.0001   43.58    0.0010
+Trend           0   -129.8587    <.0001  -14.43    <.0001  104.14    0.0010
+                1   -247.8708    <.0001  -10.89    <.0001   59.28    0.0010
+                2   1305.6558    1.0000   -9.95    <.0001   49.54    0.0010
+                3    168.0691    1.0000   -9.46    <.0001   44.72    0.0010
+
+                                             Maximum Likelihood Estimation               
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MA1,1       0.77083   0.10263      7.51    <.0001         1
+                              MA1,2       0.14296   0.12895      1.11    0.2704         2
+                              MA1,3      -0.20790   0.10278     -2.02    0.0460         3
+
+                                             Variance Estimate    0.056846
+                                             Std Error Estimate   0.238425
+                                             AIC                  1.173489
+                                             SBC                  8.803373
+                                             Number of Residuals        94
+
+                                          Correlations of Parameter Estimates  
+
+                                        Parameter     MA1,1     MA1,2     MA1,3
+                                        MA1,1         1.000    -0.604     0.008
+                                        MA1,2        -0.604     1.000    -0.605
+                                        MA1,3         0.008    -0.605     1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      5.45         3    0.1415     0.024     0.010    -0.140     0.020     0.183    -0.013
+              12      6.31         9    0.7084     0.045    -0.036    -0.014     0.017    -0.055     0.034
+              18      8.72        15    0.8915     0.007     0.077    -0.055     0.051    -0.074     0.062
+              24     13.56        21    0.8879    -0.090     0.025     0.001    -0.080    -0.005    -0.152
+
+                                            Model for variable tr2_CPIAUCSL  
+
+                                          Period(s) of Differencing         1
+
+                                                Moving Average Factors                     
+
+                            Factor 1:  1 - 0.77083 B**(1) - 0.14296 B**(2) + 0.20790 B**(3)
+
+                                       Forecasts for variable tr2_CPIAUCSL         
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                     92   -0.0023     0.2384     -0.4696     0.4650
+                                     93    0.0815     0.2446     -0.3979     0.5609
+                                     94    0.0680     0.2455     -0.4131     0.5491
+                                     95    0.0680     0.2553     -0.4324     0.5683
+                                     96    0.0680     0.2647     -0.4509     0.5869
+                                     97    0.0680     0.2739     -0.4688     0.6048
+                                     98    0.0680     0.2827     -0.4861     0.6221
+                                     99    0.0680     0.2913     -0.5029     0.6389
+                                    100    0.0680     0.2996     -0.5192     0.6552
+                                    101    0.0680     0.3077     -0.5351     0.6710
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     5
+
+                                                  The ARIMA Procedure
+
+
+                                            Name of Variable = tr2_CPIAUCSL          
+
+                                  Period(s) of Differencing                         1
+                                  Mean of Working Series                     -0.00415
+                                  Standard Deviation                          0.29296
+                                  Number of Observations                           94
+                                  Observation(s) eliminated by differencing         1
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     22.67         6    0.0009    -0.395    -0.109    -0.068     0.010     0.204    -0.127
+              12     24.15        12    0.0194     0.040    -0.042     0.000     0.062    -0.077     0.027
+              18     28.78        18    0.0511    -0.010     0.073    -0.093     0.070    -0.083     0.118
+
+Minimum Information Criterion
+
+Lags           MA 0       MA 1       MA 2       MA 3       MA 4       MA 5
+AR 0       -2.46735   -2.84489    -2.8178   -2.77003   -2.75542   -2.75582
+AR 1       -2.60186   -2.80918   -2.77191   -2.72372   -2.71098   -2.73525
+AR 2       -2.66821   -2.77011    -2.7249   -2.68257    -2.6633    -2.6906
+AR 3       -2.74114   -2.75465   -2.70869   -2.66201   -2.62864   -2.64299
+AR 4       -2.81824   -2.77118   -2.73147   -2.68325   -2.64193   -2.59776
+AR 5       -2.77305   -2.72472   -2.68473   -2.63653    -2.5993   -2.55178
+
+Error series model: AR(6)
+Minimum Table Value: BIC(0,1) = -2.84489
+
+Augmented Dickey-Fuller Unit Root Tests
+
+Type         Lags         Rho  Pr < Rho     Tau  Pr < Tau       F    Pr > F
+Zero Mean       0   -129.6981    <.0001  -14.56    <.0001
+                1   -245.6017    <.0001  -10.96    <.0001
+                2   1538.4522    1.0000   -9.96    <.0001
+                3    175.6975    1.0000   -9.37    <.0001
+Single Mean     0   -129.7255    <.0001  -14.49    <.0001  104.92    0.0010
+                1   -246.0517    <.0001  -10.91    <.0001   59.49    0.0010
+                2   1508.9282    1.0000   -9.92    <.0001   49.17    0.0010
+                3    174.9587    1.0000   -9.34    <.0001   43.58    0.0010
+Trend           0   -129.8587    <.0001  -14.43    <.0001  104.14    0.0010
+                1   -247.8708    <.0001  -10.89    <.0001   59.28    0.0010
+                2   1305.6558    1.0000   -9.95    <.0001   49.54    0.0010
+                3    168.0691    1.0000   -9.46    <.0001   44.72    0.0010
+
+                                             Maximum Likelihood Estimation               
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MA1,1       0.75603   0.10355      7.30    <.0001         1
+                              MA1,2       0.08501   0.12981      0.65    0.5142         2
+                              MA1,3      -0.00990   0.13020     -0.08    0.9395         3
+                              MA1,4      -0.17745   0.10489     -1.69    0.0941         4
+
+                                             Variance Estimate    0.055942
+                                             Std Error Estimate    0.23652
+                                             AIC                   0.67228
+                                             SBC                  10.84546
+                                             Number of Residuals        94
+
+                                          Correlations of Parameter Estimates       
+
+                                   Parameter     MA1,1     MA1,2     MA1,3     MA1,4
+                                   MA1,1         1.000    -0.613    -0.055     0.128
+                                   MA1,2        -0.613     1.000    -0.446    -0.060
+                                   MA1,3        -0.055    -0.446     1.000    -0.612
+                                   MA1,4         0.128    -0.060    -0.612     1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      3.22         2    0.2001     0.002    -0.028    -0.021    -0.039     0.154    -0.072
+              12      4.05         8    0.8527     0.008    -0.046    -0.044     0.013    -0.056     0.020
+              18      5.59        14    0.9758     0.033     0.061    -0.019     0.044    -0.042     0.066
+              24     11.11        20    0.9433    -0.089     0.031    -0.002    -0.104     0.005    -0.155
+
+                                            Model for variable tr2_CPIAUCSL  
+
+                                          Period(s) of Differencing         1
+
+                                                 Moving Average Factors                             
+
+                    Factor 1:  1 - 0.75603 B**(1) - 0.08501 B**(2) + 0.00990 B**(3) + 0.17745 B**(4)
+
+                                       Forecasts for variable tr2_CPIAUCSL         
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                     97    0.0278     0.2365     -0.4358     0.4914
+                                     98   -0.0104     0.2435     -0.4876     0.4668
+                                     99   -0.0304     0.2463     -0.5132     0.4524
+                                    100   -0.0509     0.2496     -0.5400     0.4383
+                                    101   -0.0509     0.2627     -0.5657     0.4639
+                                    102   -0.0509     0.2751     -0.5901     0.4884
+                                    103   -0.0509     0.2871     -0.6135     0.5118
+                                    104   -0.0509     0.2985     -0.6360     0.5342
+                                    105   -0.0509     0.3096     -0.6576     0.5559
+                                    106   -0.0509     0.3202     -0.6785     0.5767
+                                    107   -0.0509     0.3305     -0.6987     0.5969
+                                    108   -0.0509     0.3405     -0.7183     0.6165
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     6
+
+                                                  The ARIMA Procedure
+
+
+                                            Name of Variable = tr2_CPIAUCSL          
+
+                                  Period(s) of Differencing                         1
+                                  Mean of Working Series                     -0.00415
+                                  Standard Deviation                          0.29296
+                                  Number of Observations                           94
+                                  Observation(s) eliminated by differencing         1
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     22.67         6    0.0009    -0.395    -0.109    -0.068     0.010     0.204    -0.127
+              12     24.15        12    0.0194     0.040    -0.042     0.000     0.062    -0.077     0.027
+              18     28.78        18    0.0511    -0.010     0.073    -0.093     0.070    -0.083     0.118
+
+Minimum Information Criterion
+
+Lags           MA 0       MA 1       MA 2       MA 3       MA 4       MA 5
+AR 0       -2.46735   -2.84489    -2.8178   -2.77003   -2.75542   -2.75582
+AR 1       -2.60186   -2.80918   -2.77191   -2.72372   -2.71098   -2.73525
+AR 2       -2.66821   -2.77011    -2.7249   -2.68257    -2.6633    -2.6906
+AR 3       -2.74114   -2.75465   -2.70869   -2.66201   -2.62864   -2.64299
+AR 4       -2.81824   -2.77118   -2.73147   -2.68325   -2.64193   -2.59776
+AR 5       -2.77305   -2.72472   -2.68473   -2.63653    -2.5993   -2.55178
+
+Error series model: AR(6)
+Minimum Table Value: BIC(0,1) = -2.84489
+
+Augmented Dickey-Fuller Unit Root Tests
+
+Type         Lags         Rho  Pr < Rho     Tau  Pr < Tau       F    Pr > F
+Zero Mean       0   -129.6981    <.0001  -14.56    <.0001
+                1   -245.6017    <.0001  -10.96    <.0001
+                2   1538.4522    1.0000   -9.96    <.0001
+                3    175.6975    1.0000   -9.37    <.0001
+Single Mean     0   -129.7255    <.0001  -14.49    <.0001  104.92    0.0010
+                1   -246.0517    <.0001  -10.91    <.0001   59.49    0.0010
+                2   1508.9282    1.0000   -9.92    <.0001   49.17    0.0010
+                3    174.9587    1.0000   -9.34    <.0001   43.58    0.0010
+Trend           0   -129.8587    <.0001  -14.43    <.0001  104.14    0.0010
+                1   -247.8708    <.0001  -10.89    <.0001   59.28    0.0010
+                2   1305.6558    1.0000   -9.95    <.0001   49.54    0.0010
+                3    168.0691    1.0000   -9.46    <.0001   44.72    0.0010
+
+                                             Maximum Likelihood Estimation               
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MA1,1       1.16016   0.47777      2.43    0.0172         1
+                              MA1,2      -0.66620   0.64051     -1.04    0.3011         2
+                              MA1,3       0.31139   0.28979      1.07    0.2855         3
+                              MA1,4      -0.15831   0.15602     -1.01    0.3130         4
+                              AR1,1       0.41281   0.47552      0.87    0.3877         1
+                              AR1,2      -0.46291   0.35698     -1.30    0.1981         2
+
+                                             Variance Estimate    0.056113
+                                             Std Error Estimate   0.236882
+                                             AIC                  2.944042
+                                             SBC                  18.20381
+                                             Number of Residuals        94
+
+                                          Correlations of Parameter Estimates                 
+
+                         Parameter     MA1,1     MA1,2     MA1,3     MA1,4     AR1,1     AR1,2
+                         MA1,1         1.000    -0.883     0.267     0.692     0.975    -0.614
+                         MA1,2        -0.883     1.000    -0.652    -0.538    -0.854     0.886
+                         MA1,3         0.267    -0.652     1.000    -0.167     0.209    -0.770
+                         MA1,4         0.692    -0.538    -0.167     1.000     0.732    -0.407
+                         AR1,1         0.975    -0.854     0.209     0.732     1.000    -0.612
+                         AR1,2        -0.614     0.886    -0.770    -0.407    -0.612     1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      1.39         0         .    -0.006    -0.013     0.013    -0.042     0.074    -0.078
+              12      2.22         6    0.8983     0.054    -0.017    -0.033     0.013    -0.052     0.026
+              18      3.77        12    0.9872     0.030     0.062    -0.036     0.040    -0.048     0.059
+              24      9.68        18    0.9419    -0.085     0.046     0.005    -0.102    -0.001    -0.164
+
+                                            Model for variable tr2_CPIAUCSL  
+
+                                          Period(s) of Differencing         1
+
+                                                 Autoregressive Factors            
+
+                                     Factor 1:  1 - 0.41281 B**(1) + 0.46291 B**(2)
+
+                                                 Moving Average Factors                             
+
+                    Factor 1:  1 - 1.16016 B**(1) + 0.66620 B**(2) - 0.31139 B**(3) + 0.15831 B**(4)
+
+                                       Forecasts for variable tr2_CPIAUCSL         
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                     92   -0.0340     0.2369     -0.4982     0.4303
+                                     93   -0.0106     0.2443     -0.4895     0.4683
+                                     94    0.0935     0.2468     -0.3902     0.5772
+                                     95    0.1025     0.2490     -0.3855     0.5905
+                                     96    0.0580     0.2618     -0.4552     0.5711
+                                     97    0.0354     0.2809     -0.5152     0.5861
+                                     98    0.0468     0.2944     -0.5304     0.6239
+                                     99    0.0618     0.3033     -0.5327     0.6563
+                                    100    0.0628     0.3120     -0.5486     0.6743
+                                    101    0.0563     0.3220     -0.5749     0.6875
+
