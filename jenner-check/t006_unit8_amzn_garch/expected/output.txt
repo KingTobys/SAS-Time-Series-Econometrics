@@ -1,0 +1,291 @@
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     1
+
+                                                  The ARIMA Procedure
+
+
+                                                 Name of Variable = ret     
+
+                                            Mean of Working Series  -0.00179
+                                            Standard Deviation      0.022113
+                                            Number of Observations        99
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      0.83         6    0.9913     0.032     0.059    -0.004     0.008    -0.031     0.049
+              12      4.66        12    0.9685     0.031    -0.084     0.093     0.034     0.029    -0.124
+              18     12.98        18    0.7929     0.007     0.062    -0.074     0.094    -0.176    -0.138
+              24     16.61        24    0.8648    -0.098     0.019    -0.074     0.081    -0.037    -0.071
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     2
+
+                                                  The ARIMA Procedure
+
+
+                                                 Name of Variable = ret     
+
+                                            Mean of Working Series  -0.00179
+                                            Standard Deviation      0.022113
+                                            Number of Observations        99
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      0.83         6    0.9913     0.032     0.059    -0.004     0.008    -0.031     0.049
+              12      4.66        12    0.9685     0.031    -0.084     0.093     0.034     0.029    -0.124
+              18     12.98        18    0.7929     0.007     0.062    -0.074     0.094    -0.176    -0.138
+              24     16.61        24    0.8648    -0.098     0.019    -0.074     0.081    -0.037    -0.071
+
+                                             Maximum Likelihood Estimation               
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MU         -0.00179   0.00232     -0.77    0.4415         0
+                              AR1,1       0.03227   0.10181      0.32    0.7520         1
+
+                                             Constant Estimate    -0.00173
+                                             Variance Estimate    0.000499
+                                             Std Error Estimate   0.022328
+                                             AIC                  -469.847
+                                             SBC                  -464.657
+                                             Number of Residuals        99
+
+                                          Correlations of Parameter Estimates
+
+                                          Parameter        MU     AR1,1
+                                          MU            1.000     0.008
+                                          AR1,1         0.008     1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6      0.74         5    0.9808    -0.002     0.059    -0.006     0.010    -0.033     0.049
+              12      4.73        11    0.9437     0.033    -0.088     0.095     0.030     0.032    -0.125
+              18     13.05        17    0.7327     0.010     0.065    -0.079     0.102    -0.175    -0.130
+              24     16.69        23    0.8243    -0.095     0.025    -0.077     0.085    -0.037    -0.065
+
+                                                 Model for variable ret 
+
+                                                Estimated Mean  -0.00179
+
+                                                Autoregressive Factors    
+
+                                             Factor 1:  1 - 0.03227 B**(1)
+
+                                            Forecasts for variable ret             
+
+                                                              95% Confidence Limits
+                                    Obs  Forecast  Std Error                       
+                                    101   -0.0012     0.0223     -0.0450     0.0425
+                                    102   -0.0018     0.0223     -0.0456     0.0420
+                                    103   -0.0018     0.0223     -0.0456     0.0420
+                                    104   -0.0018     0.0223     -0.0456     0.0420
+                                    105   -0.0018     0.0223     -0.0456     0.0420
+                                    106   -0.0018     0.0223     -0.0456     0.0420
+                                    107   -0.0018     0.0223     -0.0456     0.0420
+                                    108   -0.0018     0.0223     -0.0456     0.0420
+                                    109   -0.0018     0.0223     -0.0456     0.0420
+                                    110   -0.0018     0.0223     -0.0456     0.0420
+                                    111   -0.0018     0.0223     -0.0456     0.0420
+                                    112   -0.0018     0.0223     -0.0456     0.0420
+                                    113   -0.0018     0.0223     -0.0456     0.0420
+                                    114   -0.0018     0.0223     -0.0456     0.0420
+                                    115   -0.0018     0.0223     -0.0456     0.0420
+                                    116   -0.0018     0.0223     -0.0456     0.0420
+                                    117   -0.0018     0.0223     -0.0456     0.0420
+                                    118   -0.0018     0.0223     -0.0456     0.0420
+                                    119   -0.0018     0.0223     -0.0456     0.0420
+                                    120   -0.0018     0.0223     -0.0456     0.0420
+                                    121   -0.0018     0.0223     -0.0456     0.0420
+                                    122   -0.0018     0.0223     -0.0456     0.0420
+                                    123   -0.0018     0.0223     -0.0456     0.0420
+                                    124   -0.0018     0.0223     -0.0456     0.0420
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     3
+
+                                                  The ARIMA Procedure
+
+
+                                              Name of Variable = sq_resids  
+
+                                            Mean of Working Series  0.000488
+                                            Standard Deviation      0.000709
+                                            Number of Observations        99
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     15.61         6    0.0160    -0.211     0.218    -0.117     0.146    -0.147     0.042
+              12     18.16        12    0.1111    -0.041     0.048     0.020    -0.025     0.003    -0.132
+              18     21.34        18    0.2625    -0.014     0.026    -0.012    -0.148     0.050    -0.030
+              24     30.51        24    0.1684    -0.075    -0.107     0.118    -0.099     0.149    -0.089
+
+Minimum Information Criterion
+
+Lags           MA 0       MA 1       MA 2       MA 3       MA 4       MA 5
+AR 0       -14.5556   -14.5331   -14.5421   -14.5037   -14.4926   -14.4842
+AR 1       -14.5569   -14.5559   -14.5296   -14.4889   -14.4637    -14.439
+AR 2       -14.5725    -14.533   -14.4914   -14.4494   -14.4173   -14.3944
+AR 3         -14.53   -14.4873   -14.4466   -14.4152   -14.3822   -14.3489
+AR 4        -14.508   -14.4621   -14.4164   -14.3794   -14.3408   -14.3045
+AR 5       -14.4772   -14.4341   -14.3888   -14.3424   -14.3031   -14.2594
+
+Error series model: AR(7)
+Minimum Table Value: BIC(2,0) = -14.5725
+
+                                             Maximum Likelihood Estimation               
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MU          0.00049   0.00007      6.82    <.0001         0
+
+                                             Constant Estimate    0.000488
+                                             Variance Estimate    5.082E-7
+                                             Std Error Estimate   0.000713
+                                             AIC                  -1152.79
+                                             SBC                   -1150.2
+                                             Number of Residuals        99
+
+                                          Correlations of Parameter Estimates
+
+                                          Parameter        MU
+                                          MU            1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     15.61         6    0.0160    -0.211     0.218    -0.117     0.146    -0.147     0.042
+              12     18.16        12    0.1111    -0.041     0.048     0.020    -0.025     0.003    -0.132
+              18     21.34        18    0.2625    -0.014     0.026    -0.012    -0.148     0.050    -0.030
+              24     30.51        24    0.1684    -0.075    -0.107     0.118    -0.099     0.149    -0.089
+
+                                              Model for variable sq_resids
+
+                                              Estimated Mean  0.000488
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     4
+
+
+                                                 The AUTOREG Procedure
+                     Dependent Variable   ret
+
+                    Ordinary Least Squares Estimates
+
+          SSE                 0.04840977    DFE                                       98
+          MSE                   0.000494    Root MSE                             0.02223
+          SBC                 -469.14923    AIC                               -471.74435
+          MAE                 0.01727622    AICC                              -471.70312
+          MAPE                150.130411    HQC                               -470.69436
+          Durbin-Watson           1.9214    Total R-Square                        0.0000
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1    -0.001791     0.002234    -0.80     0.4246
+
+                    Algorithm converged.
+
+                    GARCH Estimates
+
+          SSE                 0.04835946    Observations                              99
+          MSE                  0.0004885    Uncond Var                        0.00048848
+          Log Likelihood      236.923642    Total R-Square                        0.0010
+          SBC                 -450.87169    AIC                               -463.84728
+          MAE                 0.01731086    AICC                              -463.20212
+          MAPE                137.256594    HQC                               -458.59734
+                                            Normality Test                        0.0907
+                                            Pr > ChiSq                            0.9557
+
+                        Parameter Estimates
+
+                                              Standard              Approx
+          Variable        DF     Estimate        Error  t Value   Pr > |t|
+          ----------------------------------------------------------------
+          Intercept        1    -0.001792     0.002357    -0.76     0.4471
+          AR1              1      -0.0323       0.1432    -0.23     0.8214
+          ARCH0            1     0.000138    2.0285E-5     6.81     <.0001
+          ARCH1            0            0            0        .          .
+          GARCH1           1       0.7172    9.9088E-9 72378815     <.0001
+
+
+                                                   The Jenner System               17:53 Tuesday, December 1, 2026     5
+
+                                                  The ARIMA Procedure
+
+
+                                              Name of Variable = sq_resids  
+
+                                            Mean of Working Series         1
+                                            Standard Deviation      1.452039
+                                            Number of Observations        99
+
+                                      Autocorrelation Check for White Noise                               
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     15.61         6    0.0160    -0.211     0.218    -0.117     0.146    -0.147     0.042
+              12     18.16        12    0.1110    -0.041     0.048     0.020    -0.025     0.003    -0.132
+              18     21.34        18    0.2625    -0.014     0.026    -0.012    -0.148     0.050    -0.030
+              24     30.51        24    0.1684    -0.075    -0.107     0.118    -0.099     0.149    -0.089
+
+Minimum Information Criterion
+
+Lags           MA 0       MA 1       MA 2       MA 3       MA 4       MA 5
+AR 0       0.692829   0.715319   0.706304   0.744663   0.755784   0.764192
+AR 1       0.691521   0.692444   0.718814    0.75952   0.784647   0.809423
+AR 2       0.675852   0.715391      0.757    0.79899   0.831062   0.853976
+AR 3       0.718375   0.761049   0.801767   0.833223   0.866222   0.899522
+AR 4       0.740366   0.786319   0.831982   0.869016   0.907599   0.943926
+AR 5       0.771146   0.814231   0.859616   0.905953   0.945328   0.988948
+
+Error series model: AR(7)
+Minimum Table Value: BIC(2,0) = 0.675852
+
+                                             Maximum Likelihood Estimation               
+
+                                                   Standard              Approx          
+                              Parameter  Estimate     Error   t Value  Pr > |t|       Lag
+                              MU          1.00000   0.14668      6.82    <.0001         0
+
+                                             Constant Estimate           1
+                                             Variance Estimate    2.129933
+                                             Std Error Estimate   1.459429
+                                             AIC                  356.7977
+                                             SBC                  359.3928
+                                             Number of Residuals        99
+
+                                          Correlations of Parameter Estimates
+
+                                          Parameter        MU
+                                          MU            1.000
+
+                                        Autocorrelation Check of Residuals                                
+
+                                                 --------------------Autocorrelations--------------------
+              To      Chi-                Pr >                                                            
+             Lag    Square        DF     ChiSq                                                            
+               6     15.61         6    0.0160    -0.211     0.218    -0.117     0.146    -0.147     0.042
+              12     18.16        12    0.1110    -0.041     0.048     0.020    -0.025     0.003    -0.132
+              18     21.34        18    0.2625    -0.014     0.026    -0.012    -0.148     0.050    -0.030
+              24     30.51        24    0.1684    -0.075    -0.107     0.118    -0.099     0.149    -0.089
+
+                                              Model for variable sq_resids
+
+                                              Estimated Mean         1
+

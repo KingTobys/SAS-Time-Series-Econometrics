@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-01T17:53:51.967121Z",
+  "_captured_run_id": "r_ccadc941868341a0b293bd801a7cf8e8",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set MYCON.MIDS has 96 observations and 3 variables.",
+    "NOTE: PROC ARIMA data=MYCON.MIDS",
+    "NOTE: PROC ARIMA completed. 0 model(s) estimated.",
+    "NOTE: PROC ARIMA completed. 1 model(s) estimated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

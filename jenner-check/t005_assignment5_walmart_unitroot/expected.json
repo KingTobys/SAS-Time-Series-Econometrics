@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-12-01T17:53:51.969029Z",
+  "_captured_run_id": "r_755ae57df05b47a38fe3ea499822b47a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set MYCON.WALMART has 100 observations and 2 variables.",
+    "NOTE: PROC TIMESERIES data=MYCON.WALMART",
+    "NOTE: PROC ARIMA data=MYCON.WALMART",
+    "NOTE: PROC ARIMA completed. 0 model(s) estimated."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

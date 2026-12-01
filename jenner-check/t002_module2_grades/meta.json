@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_module2_grades",
+  "source_file": "Module2.sas",
+  "source_blob_sha": "3ee88d4c7e1d7f20a66ce08570706609b85acc62",
+  "source_commit": "9acd8c6f333fbf5855e9e450b12ee45decbf44be",
+  "notes": "The grade-book DATA step with cards, PROC FORMAT/PRINT, and the PROC SORT/MEANS section, unmodified; the INFILE-based sections are not included."
+}

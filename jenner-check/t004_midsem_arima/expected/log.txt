@@ -1,0 +1,126 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* stand-in for the course library: MYCON.MIDS with a monthly series y and its log (96 rows) */
+5          libname mycon '.';
+NOTE: Library MYCON assigned path=..
+6          data mycon.mids;
+7            retain seed 20230 lag_e 0 log_y 4.6;
+8            do i = 1 to 96;
+9              e = 0.02*rannor(seed);
+10             log_y = log_y + 0.01 + e + 0.5*lag_e;
+11             lag_e = e;
+12             y = exp(log_y);
+13             date = intnx('month', '01jan2012'd, i-1);
+14             format date date9.;
+15             output;
+16           end;
+17           drop i seed e lag_e;
+18         run;
+NOTE: DATA MYCON.MIDS
+
+
+NOTE: The data set MYCON.MIDS has 96 observations and 3 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+19
+20
+21         *Creating initial ACF,PACF, and IACF;
+22         proc arima data=MYCON.MIDS;
+23          identify var= log_y (1);
+24         run;
+25
+26
+27         *Checking stationarity;
+28         proc arima data=MYCON.MIDS;
+NOTE: PROC ARIMA data=MYCON.MIDS
+
+NOTE: PROC ARIMA completed. 0 model(s) estimated.
+29          identify var= log_y stationarity= (adf=12);
+30         run;
+31
+32
+33
+34
+35         *Estimating Candidate Models;
+36         proc arima data=MYCON.MIDS;
+NOTE: PROC ARIMA data=MYCON.MIDS
+
+NOTE: PROC ARIMA completed. 0 model(s) estimated.
+37          identify var= log_y (1) minic;
+38          estimate q=(1 2) noconstant  ;
+39         run;
+40
+41         * Creating forecast;
+42         proc arima data=MYCON.MIDS;
+NOTE: PROC ARIMA data=MYCON.MIDS
+
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+43          identify var= log_y (1) noprint;
+44          estimate   q= (1) noconstant;
+45          forecast lead=12 id=date interval=month;
+46         run;
+47
+48
+49         *holding back to Create MSE;
+50         proc arima data=MYCON.MIDS;
+NOTE: PROC ARIMA data=MYCON.MIDS
+
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+51           identify var= log_y (1) noprint;
+52          estimate  q= (1) noconstant;
+53          forecast lead=12 back =12 out=MyCon.forecs id=date interval=month NOOUTALL;
+54         run;
+55
+56         *Creating squared Error;
+57         data mycon.SQER;
+NOTE: PROC ARIMA data=MYCON.MIDS
+
+NOTE: Output dataset MYCON.FORECS created with 24 observations.
+NOTE: PROC ARIMA completed. 1 model(s) estimated.
+58          set Mycon.forecs;
+59          squaredEr= residual**2;
+60          keep squaredEr;
+61         run;
+NOTE: DATA MYCON.SQER
+
+NOTE: Missing values were generated as a result of performing an operation on missing values.
+      Each place is given by: (Number of times) at (Line):(Column).
+      12 at 59:21
+
+NOTE: There were 24 observations read from the data set MYCON.FORECS.
+NOTE: The data set MYCON.SQER has 24 observations and 1 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+62
+63         *Find mean of squared residuals;
+64         proc means data=mycon.SQER mean;
+65         run;
+NOTE: PROC MEANS
+NOTE: PROC MEANS statement used.
+66
+67
+68
+69
+70         *Varince estimate;
+71         *0.000061;
+72
+73         data MYcon.levelforecast;
+74          set mycon.forecs;
+75          air_forecast = exp(Forecast + .5*.000061);
+76          run;
+NOTE: DATA MYCON.LEVELFORECAST
+
+
+NOTE: There were 24 observations read from the data set MYCON.FORECS.
+NOTE: The data set MYCON.LEVELFORECAST has 24 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: ODS plot written: ./ods_output/arima_seriescorrpanel.svg
+NOTE: ODS plot written: ./ods_output/arima_residualcorrpanel.svg
+NOTE: ODS plot written: ./ods_output/arima_residualnormalitypanel.svg
+NOTE: ODS plot written: ./ods_output/arima_forecastsonlyplot.svg

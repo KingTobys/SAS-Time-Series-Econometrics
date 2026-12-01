@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_final_exams_cpi",
+  "source_file": "FINAL EXAMS.sas",
+  "source_blob_sha": "d21d4ce427f87d2ae3dc5a7113815122ae388781",
+  "source_commit": "9acd8c6f333fbf5855e9e450b12ee45decbf44be",
+  "notes": "Final exam script unmodified; MYCON.FE is a simulated 96-month CPI series created in autoexec.sas."
+}
